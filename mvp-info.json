@@ -1,0 +1,19 @@
+{
+  "name": "AI Sales Assistant for Construction",
+  "slug": "ai-sales-assistant-for-construction",
+  "created_at": "2026-06-10T19:29:47.687Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://ai-sales-assistant-for-construction-web.onrender.com",
+    "backend_prod": "https://ai-sales-assistant-for-construction-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
